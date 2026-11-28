@@ -1,0 +1,4 @@
+\e[31mred\e[0m normal \e[1;32mbold green\e[0m
+\x1b[34;47mblue on white\x1b[0m \033[4;33munderlined yellow\033[0m
+ESC[38;5;208morange (256)ESC[0m ESC[38;2;255;105;180mpink (truecolor)ESC[0m
+ESC[91mbright red ESC[3mitalic ESC[9mstrike ESC[0m

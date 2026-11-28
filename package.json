@@ -1,0 +1,43 @@
+{
+  "name": "ansi-text-colors",
+  "displayName": "ANSI Text Colors",
+  "description": "Renders ANSI SGR color sequences written as text (\\e[31m, \\x1b[31m, \\033[31m, ESC[31m) or real escape characters.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "engines": { "vscode": "^1.75.0" },
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "categories": ["Other"],
+  "contributes": {
+    "commands": [
+      { "command": "ansiColors.toggle", "title": "ANSI Colors: Toggle" }
+    ],
+    "configuration": {
+      "title": "ANSI Text Colors",
+      "properties": {
+        "ansiColors.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Render ANSI color sequences."
+        },
+        "ansiColors.sequenceDisplay": {
+          "type": "string",
+          "enum": ["show", "dim", "hide"],
+          "default": "dim",
+          "description": "How the escape sequences themselves are displayed."
+        },
+        "ansiColors.resetAtEndOfLine": {
+          "type": "boolean",
+          "default": true,
+          "description": "Reset styling at the end of each line instead of carrying it into the next line."
+        },
+        "ansiColors.languages": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": [],
+          "description": "Only apply to these language ids. Empty means all languages."
+        }
+      }
+    }
+  }
+}
